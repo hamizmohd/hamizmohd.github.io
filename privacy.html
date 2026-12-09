@@ -3,75 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stock Book – Privacy Policy</title>
-<style>
-  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.6; color: #1d2130; background: #fff; }
-  h1 { font-size: 26px; } h2 { font-size: 18px; margin-top: 28px; }
-  .muted { color: #5b6472; }
-</style>
+<title>Privacy Policy – Stock Book</title>
+<meta name="description" content="How Stock Book handles your data: kept on your phone, optional locked backups to your own Google Drive, no server and no advertising.">
+<meta name="theme-color" content="#3730a3">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>Stock Book – Privacy Policy</h1>
-<p class="muted">Last updated: 9 December 2026 · Contact: <a href="mailto:stockbook43@gmail.com">stockbook43@gmail.com</a></p>
+<a class="skip" href="#main">Skip to content</a>
 
-<p>Stock Book is a stock, billing and accounts app for shops. This policy explains what happens to your data.</p>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="img/icon-192.png" alt="" width="36" height="36">Stock Book</a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#features">Features</a>
+      <a href="./#privacy">Your data</a>
+      <a class="btn btn-brand" href="mailto:stockbook43@gmail.com">Contact us</a>
+    </nav>
+  </div>
+</header>
 
-<h2>1. Your business data stays with you</h2>
-<p>Items, parties, bills, payments, photos and settings are stored <b>only on your phone</b>. We (the developer) do not run a server
-and cannot see, collect or sell your data. There is no Stock Book account and no advertising. The only sign-in is
-the optional Google Drive backup below, to your own Google account.</p>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p>Last updated: 9 December 2026 · Contact: <a href="mailto:stockbook43@gmail.com" style="color:#ffd54f">stockbook43@gmail.com</a></p>
+    </div>
+  </div>
 
-<h2>2. Backups</h2>
-<ul>
-  <li><b>Google Drive backup (optional):</b> if you turn it on, Stock Book signs in to the Google account you choose and
-  saves copies of your shop (with item photos) in a hidden folder of <i>your own</i> Google Drive. Before a copy leaves
-  the phone it is locked (AES-256 encryption) with your backup password, so neither Google nor we can read it. Stock Book
-  asks Google only for its own hidden folder (the <code>drive.appdata</code> permission): it cannot see, open or change
-  any other file in your Drive, and nothing else in your Drive sees its copies. It also reads your Google account's
-  email address, to show which account the copies are in. The copies go straight from your phone to your Google Drive;
-  we (the developer) run no server and never receive them.</li>
-  <li><b>Android's phone backup:</b> if backup is turned on in your phone's settings, Android copies the app's data to <i>your own</i> Google account
-  (Google Drive). This is controlled by you and Google; we have no access to it.</li>
-  <li><b>Backup files:</b> when you choose "Back up" or "Share backup", a file is saved or sent only where you choose
-  (Google Drive, WhatsApp, email, a folder on your phone).</li>
-</ul>
+  <div class="wrap policy">
+    <aside class="toc" aria-label="On this page">
+      <b>On this page</b>
+      <ol>
+        <li><a href="#s1">Your business data</a></li>
+        <li><a href="#s2">Backups</a></li>
+        <li><a href="#s3">Google user data</a></li>
+        <li><a href="#s4">Permissions and why</a></li>
+        <li><a href="#s5">Information you send us</a></li>
+        <li><a href="#s6">Exports</a></li>
+        <li><a href="#s7">Children</a></li>
+        <li><a href="#s8">Deleting your data</a></li>
+        <li><a href="#s9">Changes</a></li>
+      </ol>
+    </aside>
 
-<h2>3. Google user data</h2>
-<p>Stock Book's use and transfer of information received from Google APIs adheres to the
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-including the Limited Use requirements. Data from your Google account is used only to save and restore your own shop's
-backup copies. It is not used for advertising, not sold, not shared with anyone, and not read by people.</p>
+    <article class="prose">
+      <p>Stock Book is a stock, billing and accounts app for shops. This policy explains what happens to your data.</p>
 
-<h2>4. Permissions and why</h2>
-<ul>
-  <li><b>Network (Wi-Fi):</b> only if you turn on "Sync shop phones". Your phones then talk directly to each other inside your shop's Wi-Fi.
-  Nothing is sent to us or to any server.</li>
-  <li><b>Camera:</b> to scan barcodes and take item photos. Photos stay in the app.</li>
-  <li><b>Bluetooth:</b> to print receipts on your thermal printer.</li>
-  <li><b>Notifications:</b> to alert you when an item is low in stock.</li>
-  <li><b>Fingerprint:</b> handled by Android to unlock the app; we never receive fingerprint data.</li>
-  <li><b>Contacts:</b> no permission. When you pick a contact for a party, Android shares only that one contact's name and number.</li>
-</ul>
+      <div class="summary">
+        <h2>The short version</h2>
+        <ul class="checks">
+          <li>Your shop's data is stored on your phone. We run no server and cannot see it.</li>
+          <li>Optional Google Drive backups go to a hidden folder in <i>your own</i> Drive, locked with your password.</li>
+          <li>Stock Book sees nothing else in your Google Drive.</li>
+          <li>No Stock Book account, no advertising, and we never sell data.</li>
+        </ul>
+      </div>
 
-<h2>5. Information you send us</h2>
-<p>If you use "Send feedback" or send an error report, you choose the app (e.g. WhatsApp or email) and the message is sent from your
-account. Error reports contain the app version, phone model and the technical error, not your business data.
-We use them only to fix problems.</p>
+      <h2 id="s1">1. Your business data stays with you</h2>
+      <p>Items, parties, bills, payments, photos and settings are stored <b>only on your phone</b>. We (the developer) do not
+        run a server and cannot see, collect or sell your data. There is no Stock Book account and no advertising. The only
+        sign-in is the optional Google Drive backup below, to your own Google account.</p>
 
-<h2>6. Exports</h2>
-<p>Files you export (PDF bills, Excel, Tally, e-invoice) are created on your phone and shared only where you choose.</p>
+      <h2 id="s2">2. Backups</h2>
+      <ul>
+        <li><b>Google Drive backup (optional):</b> if you turn it on, Stock Book signs in to the Google account you choose and
+          saves copies of your shop (with item photos) in a hidden folder of <i>your own</i> Google Drive. Before a copy leaves
+          the phone it is locked (AES-256 encryption) with your backup password, so neither Google nor we can read it. Stock
+          Book asks Google only for its own hidden folder (the <code>drive.appdata</code> permission): it cannot see, open or
+          change any other file in your Drive, and nothing else in your Drive sees its copies. It also reads your Google
+          account's email address, to show which account the copies are in. The copies go straight from your phone to your
+          Google Drive; we (the developer) run no server and never receive them.</li>
+        <li><b>Android's phone backup:</b> if backup is turned on in your phone's settings, Android copies the app's data to
+          <i>your own</i> Google account (Google Drive). This is controlled by you and Google; we have no access to it.</li>
+        <li><b>Backup files:</b> when you choose "Back up" or "Share backup", a file is saved or sent only where you choose
+          (Google Drive, WhatsApp, email, a folder on your phone).</li>
+      </ul>
 
-<h2>7. Children</h2>
-<p>Stock Book is a business app and is not directed at children under 13.</p>
+      <h2 id="s3">3. Google user data</h2>
+      <p>Stock Book's use and transfer of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. Data from your Google account is used only to save and restore your own shop's
+        backup copies. It is not used for advertising, not sold, not shared with anyone, and not read by people.</p>
 
-<h2>8. Deleting your data</h2>
-<p>Uninstalling the app deletes its data from the phone. To delete the Google Drive backup copies, choose
-Settings → Google Drive backup → Turn off → "Turn off and delete the copies" in the app, or in Google Drive go to
-Settings → Manage apps → Stock Book → Delete hidden app data. You can also remove Stock Book's access at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Backup files you saved
-elsewhere, and Android's phone backup, are deleted from those places (e.g. Google Drive → Backups).</p>
+      <h2 id="s4">4. Permissions and why</h2>
+      <ul>
+        <li><b>Network (internet and Wi-Fi):</b> for the optional Google Drive backup, and for "Sync shop phones", where your
+          phones talk directly to each other inside your shop's Wi-Fi. Nothing is sent to us or to any server of ours.</li>
+        <li><b>Camera:</b> to scan barcodes and take item photos. Photos stay in the app.</li>
+        <li><b>Bluetooth:</b> to print receipts on your thermal printer.</li>
+        <li><b>Notifications:</b> to alert you when an item is low in stock.</li>
+        <li><b>Fingerprint:</b> handled by Android to unlock the app; we never receive fingerprint data.</li>
+        <li><b>Contacts:</b> no permission. When you pick a contact for a party, Android shares only that one contact's name
+          and number.</li>
+      </ul>
 
-<h2>9. Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+      <h2 id="s5">5. Information you send us</h2>
+      <p>If you use "Send feedback" or send an error report, you choose the app (e.g. WhatsApp or email) and the message is
+        sent from your account. Error reports contain the app version, phone model and the technical error, not your
+        business data. We use them only to fix problems.</p>
+
+      <h2 id="s6">6. Exports</h2>
+      <p>Files you export (PDF bills, Excel, Tally, e-invoice) are created on your phone and shared only where you choose.</p>
+
+      <h2 id="s7">7. Children</h2>
+      <p>Stock Book is a business app and is not directed at children under 13.</p>
+
+      <h2 id="s8">8. Deleting your data</h2>
+      <p>Uninstalling the app deletes its data from the phone. To delete the Google Drive backup copies, choose
+        Settings → Google Drive backup → Turn off → "Turn off and delete the copies" in the app, or in Google Drive go to
+        Settings → Manage apps → Stock Book → Delete hidden app data. You can also remove Stock Book's access at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Backup files you saved
+        elsewhere, and Android's phone backup, are deleted from those places (e.g. Google Drive → Backups).</p>
+
+      <h2 id="s9">9. Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+      <p>Questions about this policy: <a href="mailto:stockbook43@gmail.com">stockbook43@gmail.com</a>.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="img/icon-192.png" alt="" width="36" height="36">Stock Book</a>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="mailto:stockbook43@gmail.com">Contact</a>
+    </nav>
+    <p class="note">© 2026 Stock Book.</p>
+  </div>
+</footer>
 </body>
 </html>
